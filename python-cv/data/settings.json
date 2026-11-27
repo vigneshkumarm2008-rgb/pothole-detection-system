@@ -1,0 +1,13 @@
+{
+  "base_lat": 12.9756,
+  "base_lng": 77.6068,
+  "beep": true,
+  "camera": "9",
+  "confirm_frames": 4,
+  "gps_baud": 9600,
+  "gps_port": "",
+  "sensitivity": 1.0,
+  "speed_kmh": 32.0,
+  "units": "metric",
+  "width": 640
+}

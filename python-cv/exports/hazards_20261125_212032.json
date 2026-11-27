@@ -1,0 +1,126 @@
+{
+  "exported": 1795621832.7634344,
+  "count": 10,
+  "hazards": [
+    {
+      "id": 10,
+      "kind": "pothole",
+      "lat": 12.975919619344875,
+      "lng": 77.607908009938,
+      "severity": "medium",
+      "confidence": 0.8174320254843971,
+      "source": "demo",
+      "ts": 1795621254.6719818,
+      "hits": 1,
+      "note": ""
+    },
+    {
+      "id": 8,
+      "kind": "pothole",
+      "lat": 12.97585963395884,
+      "lng": 77.60770006272037,
+      "severity": "high",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621253.150159,
+      "hits": 2,
+      "note": ""
+    },
+    {
+      "id": 9,
+      "kind": "pothole",
+      "lat": 12.975801436277813,
+      "lng": 77.60749831116959,
+      "severity": "high",
+      "confidence": 0.8355186521066703,
+      "source": "demo",
+      "ts": 1795621251.7828562,
+      "hits": 1,
+      "note": ""
+    },
+    {
+      "id": 7,
+      "kind": "hump",
+      "lat": 12.97579919744037,
+      "lng": 77.60749054900339,
+      "severity": "high",
+      "confidence": 0.7716532258064517,
+      "source": "demo",
+      "ts": 1795621251.337026,
+      "hits": 5,
+      "note": ""
+    },
+    {
+      "id": 6,
+      "kind": "pothole",
+      "lat": 12.975795500711387,
+      "lng": 77.60747773216735,
+      "severity": "medium",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621249.687749,
+      "hits": 2,
+      "note": ""
+    },
+    {
+      "id": 5,
+      "kind": "pothole",
+      "lat": 12.97574416146861,
+      "lng": 77.60729975731465,
+      "severity": "medium",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621248.147866,
+      "hits": 2,
+      "note": ""
+    },
+    {
+      "id": 2,
+      "kind": "hump",
+      "lat": 12.975666257661878,
+      "lng": 77.60702969012993,
+      "severity": "high",
+      "confidence": 0.93,
+      "source": "demo",
+      "ts": 1795621246.4662762,
+      "hits": 10,
+      "note": ""
+    },
+    {
+      "id": 3,
+      "kind": "pothole",
+      "lat": 12.975660004496607,
+      "lng": 77.60700801434007,
+      "severity": "high",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621246.2604644,
+      "hits": 3,
+      "note": ""
+    },
+    {
+      "id": 4,
+      "kind": "pothole",
+      "lat": 12.975682308278403,
+      "lng": 77.60708533370189,
+      "severity": "high",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621246.217254,
+      "hits": 3,
+      "note": ""
+    },
+    {
+      "id": 1,
+      "kind": "pothole",
+      "lat": 12.975625582071878,
+      "lng": 77.60688868308307,
+      "severity": "high",
+      "confidence": 0.96,
+      "source": "demo",
+      "ts": 1795621244.7530017,
+      "hits": 4,
+      "note": ""
+    }
+  ]
+}
